@@ -1,0 +1,44 @@
+{
+  "name": "realm-tournament",
+  "productName": "Realm Tournament",
+  "version": "1.0.0",
+  "description": "Realm Tournament - a dark-fairytale action adventure",
+  "author": "Realm Tournament",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "main.cjs",
+  "devDependencies": {
+    "electron": "40.0.0",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "com.realmtournament.game",
+    "productName": "Realm Tournament",
+    "asar": true,
+    "directories": {
+      "output": "out",
+      "buildResources": "build"
+    },
+    "files": [
+      "main.cjs",
+      "icon.ico",
+      "dist/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "Realm Tournament.exe"
+    },
+    "portable": {
+      "artifactName": "Realm Tournament.exe"
+    }
+  }
+}

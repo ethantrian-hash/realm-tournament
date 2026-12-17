@@ -1,0 +1,16 @@
+# Dependencies and build output
+node_modules/
+dist/
+out/
+
+# Freebuff Desktop project metadata
+.freebuff/
+
+# Python cache
+blender/__pycache__/
+*.pyc
+
+# Logs and OS files
+*.log
+.DS_Store
+Thumbs.db
